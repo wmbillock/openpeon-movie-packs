@@ -10,6 +10,11 @@
           "file": "sounds/pick-6377785996b3fd16563d98be.mp3",
           "label": "Have you ever been mistaken for a man?",
           "sha256": "38a607c26ffa4c3a75d5ae1e9f440eb29df4c7997be25ad3aade4e8a01b862b5"
+        },
+        {
+          "file": "sounds/pick-e93701288e1bfc5784d9cd46.mp3",
+          "label": "When we get back without you, I'll call your folks.",
+          "sha256": "f7ad33337a47892bbb159241ca9665b10afef7a978af88cfd535e2ccdfd51c19"
         }
       ]
     },
@@ -19,6 +24,11 @@
           "file": "sounds/pick-2e6973626cd2d798630357c8.mp3",
           "label": "Then all this bullshit that you think is so important... you can kiss all that goodbye!",
           "sha256": "8d85f98e1a5d4db5f93c760ecf99d12d4ac1b70134c7f32e276128a0fa7e8652"
+        },
+        {
+          "file": "sounds/pick-1b6a51f7c1f6eeb085be38d6.mp3",
+          "label": "I got readings in front and behind!",
+          "sha256": "02d22a95ef77ca8acb1c88eec6c69416b51120d6e3fd92b3f75d152fa64d642f"
         }
       ]
     },
@@ -28,6 +38,16 @@
           "file": "sounds/pick-6230558dccbd838335d04b40.mp3",
           "label": "I say we take off... nuke the site from orbit. It's the only way to be sure.",
           "sha256": "f1eabb1249bdefbd3d10dd2b5a2dd5782d0ddd96230995524be5b2dcd5c34591"
+        },
+        {
+          "file": "sounds/pick-81ea7f7dab7466fc80fd1f68.mp3",
+          "label": "We're on an express elevator to hell!",
+          "sha256": "f025620c66efd22ecf0970f5da7522f0c038ee5fed501f5d41848b25f0b94ea5"
+        },
+        {
+          "file": "sounds/pick-8db717654d99bc4aaf1ee193.mp3",
+          "label": "Everybody on-line. Looking good.",
+          "sha256": "2ae2bb5564c3ef9443a0c5fa5500d34843b8100179e4c6a865b1d2e73d4044ac"
         }
       ]
     },
@@ -42,6 +62,49 @@
           "file": "sounds/pick-c894eaffd5242843e8f5439f.mp3",
           "label": "Now what the fuck are we supposed to do? We're in some real pretty shit now, man!",
           "sha256": "7517d49b261a2f5d8f30e2bb49a699266ceddda2d43978cf3a000266d009d489"
+        },
+        {
+          "file": "sounds/pick-64446f716167151ad435ff0d.mp3",
+          "label": "I got a bad feeling about this drop.",
+          "sha256": "95f79e0ecce839a0945dccc0db69dd65fcd87417ec761d508841718adb743212"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/pick-504f7235c8f0c68dbce13d53.mp3",
+          "label": "I'm ready, man. Check it out. I am the ultimate badass!",
+          "sha256": "60e42615b2658a7f0431add40f120b9c902dc0525a889ced658932a7346c5b8f"
+        },
+        {
+          "file": "sounds/pick-d0454f9813cace785173fa0a.mp3",
+          "label": "Take us in low over the main colony complex.",
+          "sha256": "f76b81187ebfd0a4c5dd258f8a39e7055400e4a36b02ae603cf77fd57776ddde"
+        },
+        {
+          "file": "sounds/pick-d3e8e688776dfb4314128d32.mp3",
+          "label": "Immediate dust-off on my clear, then stay on station.",
+          "sha256": "4cbbf2ee741a92d6155f329bc8d7f5bdb207d264709659f35cad361c6d0b43f9"
+        },
+        {
+          "file": "sounds/pick-df390519a7531a8ca15f654d.mp3",
+          "label": "Two minutes, people. Get hot.",
+          "sha256": "c0a1f90d9e09549eed3855410ad73b096b20141cb961acfc906a0b316bcb99f7"
+        },
+        {
+          "file": "sounds/pick-ff07afa1e775a7172bcc05ae.mp3",
+          "label": "Get those weapons stowed. Let's go!",
+          "sha256": "e66053d2f0179d7ffffd149a13abc35986f76b07de1ac7caf8a1fa8e20166b5c"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/pick-8ac870d823dbb6d24201093a.mp3",
+          "label": "Come on, settle down, people.",
+          "sha256": "9aa0337a4ff35769e84e663ee97a20e7c8b1e2bc1ee333e7deea8101a6439958"
         }
       ]
     }
@@ -52,5 +115,5 @@
   "license": "fair-use",
   "name": "aliens-db9c2a774071",
   "tags": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
