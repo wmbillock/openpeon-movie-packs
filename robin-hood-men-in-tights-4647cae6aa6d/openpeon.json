@@ -1,0 +1,108 @@
+{
+  "author": {
+    "github": "wmbillock",
+    "name": "Willow Billock"
+  },
+  "categories": {
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/pick-bf1e266ad8b82c13d4742dfa.mp3",
+          "label": "...my solemn oath on my father's honour, on the blood of my heart...",
+          "sha256": "fae37b5b87aab350d65b266add726d4580ec564f15374360af2050cfaf194a76"
+        },
+        {
+          "file": "sounds/pick-c5c1c68f94cd579983550c01.mp3",
+          "label": "...do you know praying mantis?",
+          "sha256": "a690a0ae37f8483726c090695b5afd5c84ce4bf1a61077304e490f1e9262d22f"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/pick-6831a34f70f32ef3d9252b75.mp3",
+          "label": "Signed, Prince John's Royal Accountant, H.M.R. Blockhead.<i>\"</i>",
+          "sha256": "38ff00203f6df44a5595d605b30025fa0938c7f49e6dc6e2ccba7ecfa6896049"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/pick-01c5984f3256d1086fcf6375.mp3",
+          "label": "What we need is a great feat of strength.",
+          "sha256": "33cf0123589732f7170d85c3935711fceb909b96986ab32b8c821c91b0cf5768"
+        },
+        {
+          "file": "sounds/pick-4dfee243ab90fd77177efb50.mp3",
+          "label": "They were all killed by the plague.",
+          "sha256": "715c5f1a4468e235c4074abb52b2bcc49a5d1a5ccaab3ec447d8a4e1a6958b9a"
+        },
+        {
+          "file": "sounds/pick-9a418143f1884b75630d7214.mp3",
+          "label": "Now that you're here with me, what we have is great strength of feet!",
+          "sha256": "df09b96b92f2e780b81dc4d2886f1ce568211d3b02a69f92754d5918b626a6f7"
+        },
+        {
+          "file": "sounds/pick-c8fdcf0d47d9f7a2468140c2.mp3",
+          "label": "Eaten by the cat.",
+          "sha256": "9deddc816c04ceaf4dcd5d6a863082a1d6a69f1d363b1c6f4bdf3bcb587058b0"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/pick-986b525f6afa47ed032d1b4a.mp3",
+          "label": "Choked on the goldfish.",
+          "sha256": "acdc03387f43f6eec99103ebbd6aba1f18cf7a0414ba40711aec659d9f3b0fa0"
+        },
+        {
+          "file": "sounds/pick-dfcd01b54c779bc5d0d5532b.mp3",
+          "label": "Run over by a carriage.",
+          "sha256": "18fd0700e7b43cc2c70c39991c8741c35e69526fd183771e30ec574a557d80d5"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/pick-68f14e8ffb787c2b1a6456fb.mp3",
+          "label": "It's good to be home, ain't it, Master Robin?",
+          "sha256": "9177b1315316013e27f1d5f26a238555e9688bdfc2f4dc3441d80c447c5377cb"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/pick-4e6004b7840aaa7f919e37e0.mp3",
+          "label": "This is a sham! I vow I will restore my castle to its rightful place.",
+          "sha256": "e1a0371c877e9f352e74750cd9f476b3ceca28f3188b34e7eac3f36a632c122a"
+        },
+        {
+          "file": "sounds/pick-e191ccc4e10d3fd23e3d2410.mp3",
+          "label": "This never would've happened if your father was alive.",
+          "sha256": "9c7596dd5ea6dbc4a6a35a50767c2f2eedcea44a5f35e98b3ca506264c7a3478"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/pick-8e42fb4b0646c0f874e9734b.mp3",
+          "label": "She died of pneumonia whilst... Oh, you were away.",
+          "sha256": "dc2705313fc7ee5ab97fab985cb9f6e0a2241a2883c0bd65d7457add0375f0b7"
+        }
+      ]
+    }
+  },
+  "description": "Approved lines from Robin Hood Men in Tights",
+  "display_name": "Robin Hood Men in Tights",
+  "language": "en",
+  "license": "fair-use",
+  "name": "robin-hood-men-in-tights-4647cae6aa6d",
+  "tags": [],
+  "version": "1.0.0"
+}
