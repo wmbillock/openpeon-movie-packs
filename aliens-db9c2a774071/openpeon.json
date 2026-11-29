@@ -1,0 +1,56 @@
+{
+  "author": {
+    "github": "MattBillock",
+    "name": "Willow Billock"
+  },
+  "categories": {
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/pick-6377785996b3fd16563d98be.mp3",
+          "label": "Have you ever been mistaken for a man?",
+          "sha256": "38a607c26ffa4c3a75d5ae1e9f440eb29df4c7997be25ad3aade4e8a01b862b5"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/pick-2e6973626cd2d798630357c8.mp3",
+          "label": "Then all this bullshit that you think is so important... you can kiss all that goodbye!",
+          "sha256": "8d85f98e1a5d4db5f93c760ecf99d12d4ac1b70134c7f32e276128a0fa7e8652"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/pick-6230558dccbd838335d04b40.mp3",
+          "label": "I say we take off... nuke the site from orbit. It's the only way to be sure.",
+          "sha256": "f1eabb1249bdefbd3d10dd2b5a2dd5782d0ddd96230995524be5b2dcd5c34591"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/pick-71477811ca149f6ece72dae2.mp3",
+          "label": "No. Have you?",
+          "sha256": "c95206285c4269c09c1fca82a52b67a6af85285bc112ee4f7256531aa2c5d4e3"
+        },
+        {
+          "file": "sounds/pick-c894eaffd5242843e8f5439f.mp3",
+          "label": "Now what the fuck are we supposed to do? We're in some real pretty shit now, man!",
+          "sha256": "7517d49b261a2f5d8f30e2bb49a699266ceddda2d43978cf3a000266d009d489"
+        }
+      ]
+    }
+  },
+  "description": "Approved lines from Aliens",
+  "display_name": "Aliens",
+  "language": "en",
+  "license": "fair-use",
+  "name": "aliens-db9c2a774071",
+  "tags": [],
+  "version": "1.0.0"
+}
