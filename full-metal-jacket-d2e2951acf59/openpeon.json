@@ -1,0 +1,173 @@
+{
+  "author": {
+    "github": "MattBillock",
+    "name": "Willow Billock"
+  },
+  "categories": {
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/pick-054215b6599f71196214f474.mp3",
+          "label": "Get up! Get on your feet!",
+          "sha256": "35e15f395405b773f0088be1a425d07f207b19e9cb0b0459b846f5f70650fb94"
+        },
+        {
+          "file": "sounds/pick-1bb2acfdd0c72402d11940e6.mp3",
+          "label": "I can't hear you. Sound off like you got a pair.",
+          "sha256": "9b3cc761135de728bb0d2cc59e25fb30cb79d0adcf6b75296ed3923b4e3436b2"
+        },
+        {
+          "file": "sounds/pick-bedf5da1cb84f35040e64253.mp3",
+          "label": "You will speak only when spoken to.",
+          "sha256": "8f674fef62d2fe3baa7f5b3da3226429acc20a9bc8fd3dbc45c28f0499e6adff"
+        },
+        {
+          "file": "sounds/pick-f26b7c7a37182fc27256773b.mp3",
+          "label": "I'll be watching you!",
+          "sha256": "3eb0995f1e9a62b2b8a6ce2ad0139496e8a6b37f66489c58a2f02bacf5a58080"
+        },
+        {
+          "file": "sounds/pick-f3e0fdfff7a4d386bd7da4c3.mp3",
+          "label": "Nobody, huh?",
+          "sha256": "fad7639bf27ac8674d3c61172d01ff84ba0914ce4102df2b8c2fcd67783911de"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/pick-44f1979c86dc9fc570c66aaa.mp3",
+          "label": "\"There are many like it, but this one is mine.",
+          "sha256": "be678d62211337eea25b591642bf4cb496c829871bfdf6fdbf96a89878e6f223"
+        },
+        {
+          "file": "sounds/pick-7e1c19243149b0bf95f90a88.mp3",
+          "label": "\"I must master it, as I must master my life.",
+          "sha256": "09372e92db44e8d6dbe6358eb1c41788dc5d946749087f84d6c1132eb21da4dc"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/pick-24ba70c6fcb6f491b86eb116.mp3",
+          "label": "Here, you are all equally worthless!",
+          "sha256": "a6f19962a734d52cb774b1d041ec89bc2f2098b20ca811b737eedae7ac2f08cd"
+        },
+        {
+          "file": "sounds/pick-6a46ac033dfa15be627807cc.mp3",
+          "label": "I am Gunnery Sergeant Hartman, your senior drill instructor.",
+          "sha256": "817f74dc25a5ecb91dc87599814f0150ba41e39592e45bbac6e9949abd1f77e3"
+        },
+        {
+          "file": "sounds/pick-78c58715978a6498a0abfb6b.mp3",
+          "label": "But until that day, you are pukes!",
+          "sha256": "64b5dd51653f46f7ce9b74bbc8aa152b5547a63da7917f153bf8c229e287a038"
+        },
+        {
+          "file": "sounds/pick-e48638e8bc12b1e285b81d10.mp3",
+          "label": "\"We are the masters of our enemy.",
+          "sha256": "943cd93f50c6cb42e4662ba10f9a19498c23cb20d251ccd70f56337f84c7c3ae"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/dialogue-5.mp3",
+          "label": "There is no racial bigotry here!",
+          "sha256": "e34ffe549969319fc8ffd46d0b54275d172719f86259e78d7564b5823b1f09bc"
+        },
+        {
+          "file": "sounds/pick-055201f9a1de11982e8f2a3c.mp3",
+          "label": "\"My rifle and myself are defenders of my country.",
+          "sha256": "8bdd58e4ed764cc7a3117e987148a28f37a66f3184a1451c0e1f674628bc0bd1"
+        },
+        {
+          "file": "sounds/pick-3af5d1e828096820caf260ef.mp3",
+          "label": "I am hard, but I am fair!",
+          "sha256": "11b29f588ca00978efb298fd760cd50e388f9602f4f6bdd39cd8b76821363732"
+        },
+        {
+          "file": "sounds/pick-4980df67954ad275b2e028e2.mp3",
+          "label": "\"This is my rifle.",
+          "sha256": "aa39dee51838b47d5af1d5acfb9608c4060b83ee9a450d3ec109935173996b6e"
+        },
+        {
+          "file": "sounds/pick-773721d5bece638bc935869b.mp3",
+          "label": "\"Without me, my rifle is useless.",
+          "sha256": "209ce579447edfa19118025efd53aaf2426e6e7ab99fdf93573e05bd08ac1508"
+        },
+        {
+          "file": "sounds/pick-93affceba18dec237baae74c.mp3",
+          "label": "I admire your honesty.",
+          "sha256": "ca6d10034d365280949ca60bd7efa09ae7be4cb0dca7a85178524e34659ab077"
+        },
+        {
+          "file": "sounds/pick-a7abd180d25d3a19dd4fc492.mp3",
+          "label": "...you will be a weapon, a minister of death, praying for war.",
+          "sha256": "5662a16d24a41a21292368a6ea4e571aab2334e5728b54a44ce05d5c2b2d06a3"
+        },
+        {
+          "file": "sounds/pick-dbd01b830aec0e8a9aa757b4.mp3",
+          "label": "\"We are the saviors of my life.",
+          "sha256": "221fe7e4924769de3f0887f25355c64074f3b653d4878ef79b7e1f5f042f192a"
+        },
+        {
+          "file": "sounds/pick-fd1b84ea6fb6acbc5e682ee0.mp3",
+          "label": "\"I will.",
+          "sha256": "2285e3465c9cc92f9f58ca7eace0446b465b7b159d26eab19a80d1139ac3736a"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/pick-dbf6b11549ebcec7451eb7d3.mp3",
+          "label": "You will learn by the number!",
+          "sha256": "f9e34add658800990e86b2af6ce8398a0c8a20fdba1def052ec4ce4771f1d229"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/pick-59a8bdf6084470846782cd64.mp3",
+          "label": "Who said that?",
+          "sha256": "8ac25872f9fa4d2d94da9201e575395b8719d236209e5e20ad8122a3ed4c6467"
+        },
+        {
+          "file": "sounds/pick-e28dc3edf9db131a52b3322f.mp3",
+          "label": "\"I must fire my rifle true.",
+          "sha256": "0c578765d5182178afd6d8593eaf45c60b6934e16a9dd5618dd17a78fd5d208a"
+        },
+        {
+          "file": "sounds/pick-ef751a185733d6f792859e88.mp3",
+          "label": "\"It is my life.",
+          "sha256": "a99eea8f6d1fe3b6c2ebd4ac527b98989039de20bae2a0618cd540390e6f02bb"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/pick-3d036fa56f167d2023977de2.mp3",
+          "label": "\"...until there is no enemy, but peace.",
+          "sha256": "f6926a09d5bbf8096dfd3798caef53a882603794538e891d99582e2f066bd7b4"
+        },
+        {
+          "file": "sounds/pick-c2943fc7b8890738abee5da0.mp3",
+          "label": "\"My rifle is my best friend.",
+          "sha256": "6bd6f445f01b7747e15221e304288197b26fef2cd408e17d2d49142cbf33b044"
+        }
+      ]
+    }
+  },
+  "description": "Approved lines from Full Metal Jacket",
+  "display_name": "Full Metal Jacket",
+  "language": "en",
+  "license": "fair-use",
+  "name": "full-metal-jacket-d2e2951acf59",
+  "tags": [],
+  "version": "1.0.0"
+}
