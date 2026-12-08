@@ -1,0 +1,138 @@
+{
+  "author": {
+    "github": "wmbillock",
+    "name": "Willow Billock"
+  },
+  "categories": {
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/pick-62d323201cb756210e3a371b.mp3",
+          "label": "Secondly... I didn't have anything to do with that, OK?",
+          "sha256": "96229e6eb1ae0c764c12ea820093fe30a9201c32f0bd5e3c5f7f3f0748823c8c"
+        },
+        {
+          "file": "sounds/pick-9ab8a6654fa60d6593abf346.mp3",
+          "label": "how do you feel?",
+          "sha256": "ba4107b66fda2514ee4e78e77e159d20fd8bc580ae95acd255628809b45da507"
+        },
+        {
+          "file": "sounds/pick-c7d182a4b75180923fb82b37.mp3",
+          "label": "Now, it's important that we communicate our feelings",
+          "sha256": "da198e8ee4e5ab85d50065f74fda8dee6f5b41ccbaab23c67e3f4dce117b0cda"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/pick-a87af28b0af7bba10ebee2bb.mp3",
+          "label": "That's right. He can't even hurt a fish.",
+          "sha256": "ccf6505bb59ee6c734cb8900cb2d1e45906ef17266c227125df2649c05c78f99"
+        },
+        {
+          "file": "sounds/pick-c99b60789ad116e5329151f9.mp3",
+          "label": "It's cos you don't stick up for yourself.",
+          "sha256": "16bed1ac200db5beaea0c9a5fc7e1b638ac588b2d13922610099d329d4efaccd"
+        },
+        {
+          "file": "sounds/pick-d267dae45eb07d4767dedc17.mp3",
+          "label": "This is important.",
+          "sha256": "419089013d8786e506931aa00ace73cd214f1ef2d02fff53ec9ffde930147432"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/pick-647c7d31220a258addf8bbee.mp3",
+          "label": "Are they drinking tea? Oh! I would totally love a cup of tea right now.",
+          "sha256": "d8dac04016a4f3e3b2bc395d81b6ca1264d0f63825c77cf33f421261cc9cfa99"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/pick-0db257706743f505eb2fa521.mp3",
+          "label": "Thank you for sharing with us, Chad.",
+          "sha256": "22bd3284c5b29b1996d0004b85097c4da642e836dbc93cc80e124874e9721754"
+        },
+        {
+          "file": "sounds/pick-eba2fce211ac1a91ca441ed3.mp3",
+          "label": "Great. OK. We're really making good progress.",
+          "sha256": "d8cfdf623ff9c7577203b0bb0b43cf12acb8e3e4110a725b0f00d989a93281d2"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/pick-24226176c9d2595653714a67.mp3",
+          "label": "I cannot believe that I am standing in my own vacation home right now.",
+          "sha256": "d9db222f8c776ca9af44e290ff396600d4aa0a0810a161c09b0d03625cb43adf"
+        },
+        {
+          "file": "sounds/pick-839a70e8e785fe2feed4625a.mp3",
+          "label": "I never really had much fashion sense, anyway.",
+          "sha256": "5869d7c884249a29b3d928dc88552c4b10699a770e173ad4139fb8be8e118023"
+        },
+        {
+          "file": "sounds/pick-cbc8dedf9176983952eb589c.mp3",
+          "label": "Dreams really do come true.",
+          "sha256": "4448159fcaac125eb294d9e974caebd72dfffdbb0f462487df0bc011aeebdd78"
+        },
+        {
+          "file": "sounds/pick-e4a6e29fceb45a9cc2536daf.mp3",
+          "label": "you should relax and rest, OK?",
+          "sha256": "45603507921eb148d49bab35696c6cebdfe00190d59f50b79a85166395673c6b"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/pick-978c282a32f85ea9e1ce088a.mp3",
+          "label": "That's why you're never gonna get ahead in life.",
+          "sha256": "d1d12d97c9d83e6887478fd3c0f4ac239a3711c54ec553e8aa6fc180cf33e8cf"
+        },
+        {
+          "file": "sounds/pick-ac0aee4ccc8a29b39657c59e.mp3",
+          "label": "They brutally murdered everyone. Just for fun.",
+          "sha256": "a681298ef093a4d345bc90a72e390abdf2be17f5bda4c22312cf81461324d202"
+        },
+        {
+          "file": "sounds/pick-db9f84ab2a56a32db6069b8f.mp3",
+          "label": "No, trust me, I'm stupid. I barely even made it past the third grade.",
+          "sha256": "088abccfefe80a061a04e01ac8213d08c0049c057bac08d790279ca8146ea9b1"
+        },
+        {
+          "file": "sounds/pick-e6c5b40f62612c492069dc0e.mp3",
+          "label": "Do not even think about it.",
+          "sha256": "76b4680e3a189584fe42f63868dea44c69a0b7445d809049c1f1a3ba78e76c99"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/pick-16d72381f5517c55f283c2ab.mp3",
+          "label": "Oh, that's too easy. That's James Monroe.",
+          "sha256": "b96d7b07f305e586048879dcd666514b76be1a5d3ce10203a8153648dee85476"
+        },
+        {
+          "file": "sounds/pick-90b7fef07f6b4c3076372130.mp3",
+          "label": "The Memorial Day Massacre.",
+          "sha256": "ab4ad75a92802cdbb2b8936f7002224d325539bf3a2736ebd426ba5f87862830"
+        }
+      ]
+    }
+  },
+  "description": "Approved lines from Tucker and Dale vs. Evil",
+  "display_name": "Tucker and Dale vs. Evil",
+  "language": "en",
+  "license": "fair-use",
+  "name": "tucker-and-dale-vs-evil-5508956380e3",
+  "tags": [],
+  "version": "1.0.0"
+}
